@@ -1,7 +1,26 @@
 # Bienvenidos a la wiki de los cursos de QA
 
-## [Curso de Egg]
+## [Curso de Egg](https://github.com/eugenia1984/QA/tree/main/EGG)
 
+### 1 - [El mundo del testing](https://github.com/eugenia1984/QA/tree/main/EGG/01_el_mundo_del_testing)
+
+### 2 - [Cómo son las pruebas](https://github.com/eugenia1984/QA/tree/main/EGG/02_como_son_las_pruebas)
+
+### 3 - [Poniendo en practica las pruebas](https://github.com/eugenia1984/QA/tree/main/EGG/03_poniendo_en_practica_las_pruebas)
+
+### 4 - [Principios y ciclos]()
+
+### 5 - [Clasificación de pruebas](https://github.com/eugenia1984/QA/tree/main/EGG/05_clasificacion_de_pruebas)
+
+### 6- [Análisis, Clasificación, Ejecución de pruebas](https://github.com/eugenia1984/QA/tree/main/EGG/06_analisis_planificacion_ejecucion_de_pruebas)
+
+### 7 - [Base de datos](https://github.com/eugenia1984/QA/tree/main/EGG/07_base_de_datos)
+
+### 8 - [Testing Automation 1](https://github.com/eugenia1984/QA/tree/main/EGG/testing_automation_1): HTML5, CSS3, JavaScript
+
+### 9 - [TEsting Automation 1 - JAVA](https://github.com/eugenia1984/QA/tree/main/EGG/testing_automation_java)
+
+### 10 - [Test Automation Fundamentals](https://github.com/eugenia1984/QA/tree/main/EGG/web_automation_fundamentals)
 
 ---
 
