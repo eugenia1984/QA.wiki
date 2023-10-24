@@ -552,3 +552,7 @@ Dos cursos realizados de QA:
 - <img src="https://img.icons8.com/external-flaticons-lineal-color-flat-icons/40/null/external-qa-customer-feedback-flaticons-lineal-color-flat-icons-3.png"/> [**15 - MATERIAL EXTRA**](https://github.com/eugenia1984/QA/tree/main/INSTITUTO_WEB_QA/14_material_extra)
 
 ---
+
+Seguime: [LinkedIn - maria-eugenia-costa](https://www.linkedin.com/in/maria-eugenia-costa/)
+
+---
